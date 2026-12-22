@@ -1,0 +1,59 @@
+Package: bayes
+Version: 1.0.0
+Title: Bayesian econometrics by MCMC: 22 models ported from SciBayes
+Depends: 
+Repository: FredMukonda/njava-bayes
+
+Package: wdi
+Version: 1.0.0
+Title: World Bank World Development Indicators: download, search and plot
+Depends: 
+Repository: FredMukonda/njava-wdi
+
+Package: freddata
+Version: 1.0.0
+Title: FRED data (St. Louis Fed): series, several series side by side, OECD panels
+Depends: 
+Repository: FredMukonda/njava-freddata
+
+Package: vartool
+Version: 1.0.0
+Title: VARtool: structural VARs as in the VAR Toolbox (Cesa-Bianchi)
+Depends: 
+Repository: FredMukonda/njava-vartool
+
+Package: dsge
+Version: 1.0.0
+Title: DSGE models, DSGE-based BVAR priors and quasi-Bayesian estimation (BoE WP 716)
+Depends: 
+Repository: FredMukonda/njava-dsge
+
+Package: climdsge
+Version: 1.0.0
+Title: Climate DSGE for the world, regions and countries
+Depends: dsge, wdi
+Repository: FredMukonda/njava-climdsge
+
+Package: macrozm
+Version: 1.0.0
+Title: MacroZM: Bank of Zambia and Zambia Statistics Agency data
+Depends: 
+Repository: FredMukonda/njava-macrozm
+
+Package: yfin
+Version: 1.0.0
+Title: yfin: Yahoo Finance prices, quotes and mean-variance portfolios
+Depends: 
+Repository: FredMukonda/njava-yfin
+
+Package: macroanalysis
+Version: 1.0.0
+Title: macroanalysis: local projections, VARs, STVAR, IVAR, counterfactuals and DSGE (mm_2_2)
+Depends: 
+Repository: FredMukonda/njava-macroanalysis
+
+Package: polian
+Version: 1.0.0
+Title: PoliAn: policy analysis and causal inference (SciPoly port)
+Depends: 
+Repository: FredMukonda/njava-polian
