@@ -57,3 +57,9 @@ Version: 1.1.0
 Title: PoliAn: policy analysis and causal inference (SciPoly port)
 Depends: 
 Repository: FredMukonda/njava-polian
+
+Package: oecd
+Version: 1.0.0
+Title: OECD data: ready-made indicators and any OECD Data Explorer dataset
+Depends: 
+Repository: FredMukonda/njava-oecd
