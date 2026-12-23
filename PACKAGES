@@ -63,3 +63,9 @@ Version: 1.0.0
 Title: OECD data: ready-made indicators and any OECD Data Explorer dataset
 Depends: 
 Repository: FredMukonda/njava-oecd
+
+Package: unctad
+Version: 1.0.0
+Title: UNCTAD data: trade, investment, tariffs, commodity prices and any UNCTADstat dataset
+Depends: 
+Repository: FredMukonda/njava-unctad
