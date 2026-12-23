@@ -69,3 +69,9 @@ Version: 1.0.0
 Title: UNCTAD data: trade, investment, tariffs, commodity prices and any UNCTADstat dataset
 Depends: 
 Repository: FredMukonda/njava-unctad
+
+Package: imf
+Version: 1.0.0
+Title: IMF data: World Economic Outlook, prices, exchange rates, trade, commodities and any other IMF dataset
+Depends: 
+Repository: FredMukonda/njava-imf
