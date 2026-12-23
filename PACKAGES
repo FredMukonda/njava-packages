@@ -53,7 +53,7 @@ Depends:
 Repository: FredMukonda/njava-macroanalysis
 
 Package: polian
-Version: 1.0.0
+Version: 1.1.0
 Title: PoliAn: policy analysis and causal inference (SciPoly port)
 Depends: 
 Repository: FredMukonda/njava-polian
