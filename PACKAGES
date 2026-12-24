@@ -81,3 +81,9 @@ Version: 1.2.0
 Title: Trade economics: gravity models, general equilibrium (CGE), poverty, tariffs, SMART and GSIM simulations, export indicators
 Depends: unctad, wdi
 Repository: FredMukonda/njava-trade
+
+Package: cge
+Version: 1.0.0
+Title: Computable general equilibrium (CGE) modelling and social accounting matrices (SAM)
+Depends: wdi
+Repository: FredMukonda/njava-cge
