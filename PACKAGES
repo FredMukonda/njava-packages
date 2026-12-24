@@ -23,8 +23,8 @@ Depends:
 Repository: FredMukonda/njava-vartool
 
 Package: dsge
-Version: 1.0.0
-Title: DSGE models, DSGE-based BVAR priors and quasi-Bayesian estimation (BoE WP 716)
+Version: 2.0.0
+Title: DSGE models: a library of 12 families, estimation, HANK, learning, DSGE-VAR and DSGE-VECM
 Depends: 
 Repository: FredMukonda/njava-dsge
 
