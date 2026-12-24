@@ -87,3 +87,9 @@ Version: 1.1.1
 Title: Computable general equilibrium (CGE) modelling and social accounting matrices (SAM)
 Depends: wdi
 Repository: FredMukonda/njava-cge
+
+Package: njts
+Version: 1.0.0
+Title: Multivariate time series analysis: VAR, VARMA, cointegration, volatility and factor models
+Depends: 
+Repository: FredMukonda/njava-njts
