@@ -75,3 +75,9 @@ Version: 1.0.0
 Title: IMF data: World Economic Outlook, prices, exchange rates, trade, commodities and any other IMF dataset
 Depends: 
 Repository: FredMukonda/njava-imf
+
+Package: trade
+Version: 1.0.0
+Title: Trade economics: gravity models, general equilibrium, tariffs, SMART and GSIM simulations, export indicators
+Depends: unctad, wdi
+Repository: FredMukonda/njava-trade
