@@ -96,7 +96,7 @@ Repository: FredMukonda/njava-njts
 
 
 Package: quantum
-Version: 0.9.0
+Version: 0.10.0
 Title: Quantum VAR and DSGE models: path integrals, Hamiltonians and wave functions in economics
 Depends: 
 Repository: FredMukonda/njava-quantum
