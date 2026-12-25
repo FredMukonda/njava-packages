@@ -93,3 +93,10 @@ Version: 1.0.0
 Title: Multivariate time series analysis: VAR, VARMA, cointegration, volatility and factor models
 Depends: 
 Repository: FredMukonda/njava-njts
+
+
+Package: quantum
+Version: 0.9.0
+Title: Quantum VAR and DSGE models: path integrals, Hamiltonians and wave functions in economics
+Depends: 
+Repository: FredMukonda/njava-quantum
