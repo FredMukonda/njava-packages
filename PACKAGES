@@ -35,7 +35,7 @@ Depends: dsge, wdi
 Repository: FredMukonda/njava-climdsge
 
 Package: macrozm
-Version: 1.0.0
+Version: 1.0.1
 Title: MacroZM: Bank of Zambia and Zambia Statistics Agency data
 Depends: 
 Repository: FredMukonda/njava-macrozm
