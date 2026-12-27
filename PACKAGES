@@ -103,7 +103,7 @@ Repository: FredMukonda/njava-quantum
 
 
 Package: ericdub
-Version: 1.0.0
+Version: 1.0.1
 Title: ÉricDub: the econometrics of Grocer (Eric Dubois, Scilab) in Java, with its examples
 Depends: 
 Repository: FredMukonda/njava-ericdub
