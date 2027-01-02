@@ -107,3 +107,10 @@ Version: 1.0.1
 Title: ÉricDub: the econometrics of Grocer (Eric Dubois, Scilab) in Java, with its examples
 Depends: 
 Repository: FredMukonda/njava-ericdub
+
+
+Package: finmetrics
+Version: 1.0.0
+Title: Financial econometrics: GARCH, unit roots, cointegration, state space, regimes, extremes, copulas, SNP and EMM
+Depends: 
+Repository: FredMukonda/njava-finmetrics
