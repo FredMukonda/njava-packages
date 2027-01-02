@@ -114,3 +114,9 @@ Version: 1.0.0
 Title: Financial econometrics: GARCH, unit roots, cointegration, state space, regimes, extremes, copulas, SNP and EMM
 Depends: 
 Repository: FredMukonda/njava-finmetrics
+
+Package: PoEdata
+Version: 1.0.0
+Title: Principles of Econometrics, 4th edition: its 139 data sets, the models with formulas as in R, one example per chapter
+Depends: 
+Repository: FredMukonda/njava-PoEdata
